@@ -25,3 +25,5 @@ GitHub Pages는 main 브랜치의 루트 폴더를 배포합니다. Projects에�
 ## 프로젝트 공간
 
 `projects.js`의 목록이 비어 있거나 `#projects`의 data-enabled가 "true"가 아니면 Showcase는 숨겨집니다. 공개 승인된 실제 항목만 title, description, href, 선택적 image/imageAlt로 추가합니다. 항목은 개인 소개 뒤의 유한한 수평 공간에 나타납니다. 자동 이동은 화면 안에서만 작동하고, hover 시 감속, 직접 조작 후 정지합니다. 일반 세로 휠은 페이지 이동으로 유지합니다. 실제 콘텐츠 추가 시 넘침·스와이프·상세 페이지 복귀와 속도를 검증해야 합니다.
+
+카드와 상세 페이지 작성 규칙은 [projects/GUIDE.md](projects/GUIDE.md)에 정리되어 있습니다.

@@ -55,3 +55,11 @@
 
   .project-links{flex-direction:column;align-items:flex-start;gap:22px}
 }
+/* The top bar and the way back to the list stay in reach while reading. */
+.project-bar{position:sticky;top:0;z-index:5;background:#eef0eaeb;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:box-shadow .3s ease}
+.project-bar.is-stuck{box-shadow:0 1px 0 var(--rule),0 10px 24px -18px #30403a40}
+.project-bar-row{display:flex;align-items:center;min-height:52px;padding:0 var(--gutter)}
+.project-bar-row .project-back{width:100%;max-width:720px;margin:0 auto;padding:6px 0;line-height:1}
+.project-hero{padding-top:40px}
+@media(max-width:760px){.project-bar-row{min-height:46px}.project-hero{padding-top:28px}}
+@media(prefers-reduced-motion:reduce){.project-bar{transition:none}}

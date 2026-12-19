@@ -9,19 +9,21 @@
   <meta property="og:description" content="크리스마스까지 열 수 없는 선물을 주고받는 서비스.">
   <meta property="og:image" content="https://shellkim.github.io/assets/projects/ssulta/cover.jpg">
   <title>썰타 — Shell</title>
-  <link rel="stylesheet" href="../../styles.css?v=ssulta">
-  <link rel="stylesheet" href="../project.css?v=ssulta4">
+  <link rel="stylesheet" href="../../styles.css?v=sand">
+  <link rel="stylesheet" href="../project.css?v=sticky2">
 </head>
 <body class="project-page">
   <a class="skip" href="#content">본문으로 바로 가기</a>
-  <header class="header">
-    <a class="wordmark" href="../../" aria-label="Shell, 처음으로">Shell<span class="wordmark-dot">.</span></a>
-    <nav aria-label="주 메뉴"><a href="../../#about">소개</a><a href="../../#contact">연락 <span aria-hidden="true">↗</span></a></nav>
-  </header>
+  <div class="project-bar">
+    <header class="header">
+      <a class="wordmark" href="../../" aria-label="Shell, 처음으로">Shell<span class="wordmark-dot">.</span></a>
+      <nav aria-label="주 메뉴"><a href="../../#about">소개</a><a href="../../#projects">프로젝트</a><a href="../../#contact">연락 <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <div class="project-bar-row"><a class="project-back" href="../../#projects"><span aria-hidden="true">←</span> 프로젝트 목록</a></div>
+  </div>
 
   <main class="project-main" id="content">
     <div class="project-column">
-      <a class="project-back" href="../../#projects"><span aria-hidden="true">←</span> 프로젝트 목록</a>
       <section class="project-hero" aria-labelledby="project-title">
         <p class="eyebrow">PROJECT · 2026</p>
         <h1 id="project-title">썰타<span>SSULTA</span></h1>
@@ -123,6 +125,8 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     // The live service closes at the end of 2026; its link leaves with it.
+    const bar = document.querySelector('.project-bar');
+    addEventListener('scroll', () => bar.classList.toggle('is-stuck', scrollY > 4), { passive: true });
     document.querySelectorAll('[data-until]').forEach(link => { if (Date.now() >= Date.parse(link.dataset.until)) link.remove(); });
   </script>
 </body>
