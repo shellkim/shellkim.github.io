@@ -78,3 +78,7 @@ html{scroll-padding-top:110px}
 @media(prefers-reduced-motion:reduce){.project-entry img{transition:none}.project-entry a:hover img{transform:none}}
 /* The Contact menu lands on "일을 벗어나", with room below the fixed header. */
 #beyond{scroll-margin-top:40px}
+/* One shoreline from top to bottom: sea, wet sand, dry sand, paper. Projects continue the sand. */
+.showcase{background:linear-gradient(#f1eadf,#efe6d6)}
+.personal{background:linear-gradient(#efe6d6,#eee4d3 60%,#f5f0e6)}
+.personal-wash{-webkit-mask-image:linear-gradient(transparent,#000 40%);mask-image:linear-gradient(transparent,#000 40%)}

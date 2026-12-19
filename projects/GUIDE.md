@@ -54,6 +54,11 @@
 - 캡처는 WebP, 가로 1200px 이하, 장당 150KB 안팎. 경로: `assets/projects/<이름>/`.
 - 모든 이미지에 `alt`, `width`, `height`. 첫 화면 아래 이미지는 `loading="lazy"`.
 
+### 공유 미리보기
+
+- 페이지마다 `canonical`, `og:url`, `og:title`, `og:description`, `og:image`(1200×630, 절대 주소), `og:image:alt`, `twitter:card`를 넣음. 썰타 페이지의 `<head>`를 그대로 따라 쓰면 됨.
+- 메인 페이지 공유 이미지는 `assets/og.jpg`(바닷가 톤, 이름과 소개 문구).
+
 ## 5. 작업 순서
 
 1. 원자료 모으기: 프로젝트 저장소, 스펙, AROS 글, 화면 캡처.
