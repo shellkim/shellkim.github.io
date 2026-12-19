@@ -1,0 +1,57 @@
+/* Shared layout for project detail pages. Builds on ../../styles.css. */
+.project-page{background:linear-gradient(#e6ece6,#f1ede3 520px,var(--paper) 1100px)}
+.project-page .header{position:relative}
+.project-back{display:inline-flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);padding:8px 0;transition:color .2s}
+.project-back:hover{color:var(--ocean)}
+.project-main{padding:40px var(--gutter) 120px}
+.project-column{max-width:720px;margin:0 auto}
+.project-hero{padding-top:56px}
+.project-hero .eyebrow{color:#536a63;margin-bottom:26px}
+.project-hero h1{font-family:'DM Serif Display','Noto Sans KR',serif;font-size:clamp(56px,8vw,96px);font-weight:400;letter-spacing:-.03em;line-height:1.1}
+.project-hero h1 span{display:inline-block;margin-left:18px;font-family:'DM Sans',sans-serif;font-size:14px;letter-spacing:.18em;color:var(--muted);vertical-align:middle}
+.project-lead{margin-top:28px;font-size:clamp(19px,2vw,26px);font-weight:300;line-height:1.75;letter-spacing:-.03em;word-break:keep-all}
+.project-sub{margin-top:14px;font-size:14px;line-height:1.9;color:var(--muted);word-break:keep-all}
+.project-cover{display:block;width:100%;height:auto;max-width:1000px;margin:56px auto 0;border-radius:6px;box-shadow:0 18px 50px #30403a1f}
+.project-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin:56px auto 0;padding:26px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);max-width:1000px}
+.project-facts dt{font-size:10px;font-weight:500;letter-spacing:.15em;color:var(--muted);margin-bottom:10px}
+.project-facts dd{margin:0;font-size:13px;line-height:1.8;word-break:keep-all}
+.project-block{margin-top:110px}
+.project-block>h2,.project-column>h2{font-family:'DM Serif Display','Noto Sans KR',serif;font-size:clamp(28px,3vw,38px);font-weight:400;letter-spacing:-.02em;line-height:1.4;margin-bottom:26px;word-break:keep-all}
+.project-block p{font-size:15px;line-height:2;word-break:keep-all}
+.project-block p+p{margin-top:16px}
+.project-block em{font-style:normal;color:var(--ocean)}
+.project-steps{list-style:none;margin:48px auto 0;padding:0;max-width:1000px;display:flex;flex-direction:column;gap:90px}
+.project-step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.project-step:nth-child(even) .project-step-copy{order:2}
+.project-step-number{font-family:'DM Serif Display',Georgia,serif;font-size:15px;color:var(--ocean)}
+.project-step h3{font-size:22px;font-weight:400;letter-spacing:-.03em;margin:10px 0 16px}
+.project-step p{font-size:14px;line-height:2;color:#46524e;word-break:keep-all}
+.project-shot{margin:0}
+.project-shot img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 14px 40px #30403a1a}
+.project-shot figcaption{margin-top:14px;font-size:12px;color:var(--muted);line-height:1.7;word-break:keep-all}
+.project-points{display:grid;gap:34px;margin-top:10px}
+.project-point h3{font-size:17px;font-weight:500;letter-spacing:-.02em;margin:0 0 10px}
+.project-point p{font-size:14px;color:#46524e}
+.project-aside{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:44px;align-items:start}
+.project-links{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px}
+.project-links a{display:flex;align-items:center;gap:22px;font-size:13px;border-bottom:1px solid #a1afa7;padding:0 0 12px;color:var(--ocean);transition:border-color .2s,color .2s}
+.project-links a:hover{border-color:var(--ocean);color:var(--ink)}
+.project-links small{font-size:11px;color:var(--muted)}
+.project-end{margin-top:120px;padding-top:30px;border-top:1px solid var(--rule)}
+@media(max-width:760px){
+  .project-main{padding:24px var(--gutter) 90px}
+  .project-hero{padding-top:36px}
+  .project-hero h1 span{display:block;margin:12px 0 0 2px}
+  .project-cover{margin-top:40px}
+  .project-facts{grid-template-columns:1fr 1fr;gap:24px 20px}
+  .project-block{margin-top:80px}
+  .project-block p{font-size:14px}
+  .project-steps{gap:64px}
+  .project-step{grid-template-columns:1fr;gap:24px}
+  .project-step:nth-child(even) .project-step-copy{order:0}
+  .project-aside{grid-template-columns:1fr}
+  .project-aside .project-shot{max-width:280px}
+
+
+  .project-links{flex-direction:column;align-items:flex-start;gap:22px}
+}

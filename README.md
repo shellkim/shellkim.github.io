@@ -20,8 +20,8 @@
 
 공개 주소: https://shellkim.github.io/
 
-GitHub Pages는 main 브랜치의 루트 폴더를 배포합니다. Projects는 현재 비활성 상태이며 실제 공개 작업이 생기면 다시 활성화할 수 있습니다.
+GitHub Pages는 main 브랜치의 루트 폴더를 배포합니다. Projects에는 공개 승인된 작업만 표시합니다.
 
 ## 프로젝트 공간
 
-`projects.js`의 목록은 현재 비어 있으며 Showcase는 숨겨져 있습니다. 공개 승인된 실제 항목만 title, description, href, 선택적 image/imageAlt로 추가합니다. 항목은 개인 소개 뒤의 유한한 수평 공간에 나타납니다. 자동 이동은 화면 안에서만 작동하고, hover 시 감속, 직접 조작 후 정지합니다. 일반 세로 휠은 페이지 이동으로 유지합니다. 실제 콘텐츠 추가 시 넘침·스와이프·상세 페이지 복귀와 속도를 검증해야 합니다.
+`projects.js`의 목록이 비어 있거나 `#projects`의 data-enabled가 "true"가 아니면 Showcase는 숨겨집니다. 공개 승인된 실제 항목만 title, description, href, 선택적 image/imageAlt로 추가합니다. 항목은 개인 소개 뒤의 유한한 수평 공간에 나타납니다. 자동 이동은 화면 안에서만 작동하고, hover 시 감속, 직접 조작 후 정지합니다. 일반 세로 휠은 페이지 이동으로 유지합니다. 실제 콘텐츠 추가 시 넘침·스와이프·상세 페이지 복귀와 속도를 검증해야 합니다.

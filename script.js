@@ -50,9 +50,12 @@ if (showcase.dataset.enabled === 'true' && projects.length) {
     track.append(article);
   });
   // Duplicate one sequence to cross the seam without a visible rewind.
+  // Only when the originals alone overflow, so a short list never shows repeats.
   const originals = [...track.children];
-  originals.forEach(entry => { const copy = entry.cloneNode(true); copy.setAttribute('aria-hidden', 'true'); copy.inert = true; track.append(copy); });
-  const cycleWidth = () => track.children[originals.length].offsetLeft - track.children[0].offsetLeft;
+  if (track.scrollWidth > track.clientWidth + 1) {
+    originals.forEach(entry => { const copy = entry.cloneNode(true); copy.setAttribute('aria-hidden', 'true'); copy.inert = true; track.append(copy); });
+  }
+  const cycleWidth = () => track.children[originals.length] ? track.children[originals.length].offsetLeft - track.children[0].offsetLeft : 0;
   const play = showcase.querySelector('[data-action="play"]');
   let automatic = !motion.matches;
   let visible = false;
