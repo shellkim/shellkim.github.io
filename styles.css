@@ -76,3 +76,5 @@ html{scroll-padding-top:110px}
 .project-entry a:hover img,.project-entry a:focus-visible img{transform:translateY(-3px);box-shadow:inset 0 0 0 1px #fffaf0b3,0 1px 0 #fffaf2,0 14px 22px -8px #6f5f4466,0 30px 48px -22px #315f6355}
 @media(max-width:760px){.project-entry img{padding:8px;outline-offset:-8px}}
 @media(prefers-reduced-motion:reduce){.project-entry img{transition:none}.project-entry a:hover img{transform:none}}
+/* The Contact menu lands on "일을 벗어나", with room below the fixed header. */
+#beyond{scroll-margin-top:40px}
