@@ -16,11 +16,12 @@ GitHub Pages는 `main` 브랜치의 루트 폴더를 배포합니다. push하면
 - `styles.css`: 색상, 타이포그래피, 반응형 배치, 프로젝트 카드 액자
 - `script.js`: 연도, 프로젝트 카드 가로 공간, 스크롤 등장 효과
 - `ribbon-glow.js`: 첫 화면의 리본 빛(Ribbon Glow) 효과
+- `shells.js`: '일을 벗어나' 모래 위에 숨은 조개 하나. 누르면 '조개 발견, 오늘 운이 좋은 날'이 떠오름
 - `projects.js`: 메인 페이지 프로젝트 카드 목록
 - `projects/<이름>/index.html`: 프로젝트 상세 페이지 (현재 `ssulta`)
 - `projects/project.css`: 상세 페이지 공용 스타일
 - `projects/GUIDE.md`: 카드와 상세 페이지 작성 규칙
-- `assets/`: 로고, 프로젝트 이미지 (`assets/projects/<이름>/`)
+- `assets/`: 상단 로고(`logo.webp`), 공유 미리보기(`og.jpg`), 조개(`shell.webp`), 소속 로고, 프로젝트 이미지(`assets/projects/<이름>/`)
 
 상단 메뉴는 `소개 · 프로젝트 · 연락`이며, `연락`은 '일을 벗어나'(`#beyond`)부터 보이도록 이동합니다.
 

@@ -82,3 +82,22 @@ html{scroll-padding-top:110px}
 .showcase{background:linear-gradient(#f1eadf,#efe6d6)}
 .personal{background:linear-gradient(#efe6d6,#eee4d3 60%,#f5f0e6)}
 .personal-wash{-webkit-mask-image:linear-gradient(transparent,#000 40%);mask-image:linear-gradient(transparent,#000 40%)}
+/* A shell half-hidden in the sand. Only the shell moves; the sand stays put. */
+.shell{position:absolute;z-index:2;width:46px;height:46px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.shell img{position:relative;z-index:1;display:block;width:100%;height:auto;pointer-events:none;opacity:.78;transform:rotate(var(--tilt,-12deg));transition:opacity .3s ease,transform .3s ease;-webkit-mask-image:linear-gradient(#000 46%,transparent 86%);mask-image:linear-gradient(#000 46%,transparent 86%);filter:drop-shadow(0 1px 1px #8a6f5a33)}
+.shell::after{content:'';position:absolute;z-index:2;left:-34%;right:-34%;bottom:-4px;height:52%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,#ebdfca 0%,#eee3d1 42%,#eee4d300 72%);pointer-events:none}
+.shell:hover img,.shell:focus-visible img{opacity:1;transform:rotate(var(--tilt,-12deg)) translateY(-2px)}
+.shell:focus-visible{outline:2px solid var(--ocean);outline-offset:6px;border-radius:50%}
+.shell.is-found img{opacity:1;animation:shell-wiggle .6s ease}
+.shell-spot-personal{right:18%;bottom:46px;--tilt:10deg}
+.shell-note{position:absolute;z-index:3;bottom:calc(100% + 10px);left:50%;padding:9px 16px;border-radius:999px;background:#fffaf2f0;box-shadow:0 8px 20px -10px #6f5f4466,0 0 0 1px #e6d8c4;color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-size:13px;letter-spacing:-.01em;white-space:nowrap;pointer-events:none;transform:translateX(-50%);opacity:0;animation:shell-note 3.6s ease-in-out forwards}
+.shell-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes shell-wiggle{0%,100%{transform:rotate(var(--tilt,-12deg))}30%{transform:rotate(calc(var(--tilt,-12deg) - 14deg)) translateY(-3px)}60%{transform:rotate(calc(var(--tilt,-12deg) + 10deg))}}
+@keyframes shell-note{0%{opacity:0;translate:0 6px}26%,72%{opacity:1;translate:0 0}100%{opacity:0;translate:0 -6px}}
+@media(max-width:760px){.shell-spot-personal{right:10%;bottom:30px;width:40px;height:40px}.shell-spot-personal .shell-note{left:auto;right:-6px;transform:none}}
+@media(prefers-reduced-motion:reduce){.shell img,.shell.is-found img{animation:none;transition:none}.shell-note{animation:shell-note-still 3.6s ease-in-out forwards}@keyframes shell-note-still{0%,100%{opacity:0}26%,72%{opacity:1}}}
+/* Logo mark in the top bar. */
+.wordmark-logo{display:block;line-height:0;letter-spacing:0}.wordmark-logo img{display:block;height:34px;width:auto}
+@media(max-width:760px){.wordmark-logo img{height:29px}}
+footer .wordmark-logo img{height:26px}
+@media(max-width:760px){footer .wordmark-logo img{height:23px}}
